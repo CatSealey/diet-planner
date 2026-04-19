@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meal Plan Builder</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <p class="eyebrow">Diet planner app</p>
+      <h1>Build a printable 4-week meal plan</h1>
+      <p class="intro">Pick the meals you want to repeat, set a daily calorie target, preview the plan, and download a print-ready PDF.</p>
+    </header>
+
+    <main class="layout">
+      <section class="panel form-panel">
+        <form action="{{ url_for('plan_preview') }}" method="post">
+          <div class="field-group">
+            <label for="daily_calories">Daily calorie target</label>
+            <input id="daily_calories" name="daily_calories" type="number" min="1200" max="4500" step="50" value="{{ form_state.daily_calories }}" required>
+          </div>
+
+          <div class="picker-grid">
+            <section class="picker-block">
+              <h2>Breakfasts</h2>
+              {% for meal in breakfasts %}
+                <label class="choice-card">
+                  <input type="checkbox" name="breakfasts" value="{{ meal.name }}" {% if meal.name in form_state.breakfasts %}checked{% endif %}>
+                  <span>{{ meal.name }}</span>
+                </label>
+              {% endfor %}
+            </section>
+
+            <section class="picker-block">
+              <h2>Lunches</h2>
+              {% for meal in lunches %}
+                <label class="choice-card">
+                  <input type="checkbox" name="lunches" value="{{ meal.name }}" {% if meal.name in form_state.lunches %}checked{% endif %}>
+                  <span>{{ meal.name }}</span>
+                </label>
+              {% endfor %}
+            </section>
+
+            <section class="picker-block">
+              <h2>Dinners</h2>
+              {% for meal in dinners %}
+                <label class="choice-card">
+                  <input type="checkbox" name="dinners" value="{{ meal.name }}" {% if meal.name in form_state.dinners %}checked{% endif %}>
+                  <span>{{ meal.name }}</span>
+                </label>
+              {% endfor %}
+            </section>
+          </div>
+
+          {% if error %}
+            <p class="error-banner">{{ error }}</p>
+          {% endif %}
+
+          <div class="actions">
+            <button type="submit" class="primary-btn">Preview plan</button>
+          </div>
+        </form>
+
+        {% if plan %}
+          <form action="{{ url_for('download_plan') }}" method="post" class="download-form">
+            <input type="hidden" name="daily_calories" value="{{ form_state.daily_calories }}">
+            {% for name in form_state.breakfasts %}
+              <input type="hidden" name="breakfasts" value="{{ name }}">
+            {% endfor %}
+            {% for name in form_state.lunches %}
+              <input type="hidden" name="lunches" value="{{ name }}">
+            {% endfor %}
+            {% for name in form_state.dinners %}
+              <input type="hidden" name="dinners" value="{{ name }}">
+            {% endfor %}
+            <button type="submit" class="secondary-btn">Download printable PDF</button>
+          </form>
+        {% endif %}
+      </section>
+
+      <section class="panel preview-panel">
+        {% if plan %}
+          <div class="summary-strip">
+            <article>
+              <span>Daily target</span>
+              <strong>{{ plan.daily_calories }} kcal</strong>
+            </article>
+            <article>
+              <span>Breakfast</span>
+              <strong>{{ plan.daily_targets.breakfast }} kcal</strong>
+            </article>
+            <article>
+              <span>Lunch</span>
+              <strong>{{ plan.daily_targets.lunch }} kcal</strong>
+            </article>
+            <article>
+              <span>Dinner</span>
+              <strong>{{ plan.daily_targets.dinner }} kcal</strong>
+            </article>
+            <article>
+              <span>Snack</span>
+              <strong>{{ plan.daily_targets.snack }} kcal</strong>
+            </article>
+          </div>
+
+          <section class="portion-section">
+            <h2>Portion guide</h2>
+            {% for label, meals in [("Breakfasts", plan.portion_summary.breakfasts), ("Lunches", plan.portion_summary.lunches), ("Dinners", plan.portion_summary.dinners), ("Snack", plan.portion_summary.snack)] %}
+              <div class="portion-group">
+                <h3>{{ label }}</h3>
+                {% for meal in meals %}
+                  <article class="portion-card">
+                    <header>
+                      <strong>{{ meal.name }}</strong>
+                      <span>{{ meal.calories }} kcal</span>
+                    </header>
+                    <ul>
+                      {% for component in meal.components %}
+                        <li>{{ component.display }} {{ component.name.lower() }}</li>
+                      {% endfor %}
+                    </ul>
+                  </article>
+                {% endfor %}
+              </div>
+            {% endfor %}
+          </section>
+
+          {% for week in plan.weeks %}
+            <section class="week-card">
+              <div class="week-header">
+                <h2>Week {{ week.number }}</h2>
+                <p>Meal prep pattern uses one lunch and one dinner for Monday to Wednesday, then switches for Thursday to Sunday.</p>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Day</th>
+                      <th>Breakfast</th>
+                      <th>Lunch</th>
+                      <th>Dinner</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {% for row in week.schedule %}
+                      <tr>
+                        <td>{{ row.day }}</td>
+                        <td>{{ row.breakfast }}</td>
+                        <td>{{ row.lunch }}</td>
+                        <td>{{ row.dinner }}</td>
+                      </tr>
+                    {% endfor %}
+                  </tbody>
+                </table>
+              </div>
+              <div class="shopping-list">
+                <h3>Weekly shopping list</h3>
+                <ul>
+                  {% for item in week.shopping_list %}
+                    <li>{{ item }}</li>
+                  {% endfor %}
+                </ul>
+              </div>
+            </section>
+          {% endfor %}
+        {% else %}
+          <div class="empty-state">
+            <h2>Preview appears here</h2>
+            <p>Use the controls on the left to build a four-week plan from the meals already defined in this repo.</p>
+          </div>
+        {% endif %}
+      </section>
+    </main>
+  </div>
+</body>
+</html>
