@@ -1,0 +1,3280 @@
+[
+  {
+    "name": "Weetabix + milk",
+    "category": "breakfast",
+    "suitable_for": [
+      "vegetarian",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 300,
+        "components": [
+          {
+            "name": "Weetabix biscuits",
+            "quantity": 3.0,
+            "unit": "biscuits"
+          },
+          {
+            "name": "Milk",
+            "quantity": 200.0,
+            "unit": "ml"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 400,
+        "components": [
+          {
+            "name": "Weetabix biscuits",
+            "quantity": 4.0,
+            "unit": "biscuits"
+          },
+          {
+            "name": "Milk",
+            "quantity": 350.0,
+            "unit": "ml"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 450,
+        "components": [
+          {
+            "name": "Weetabix biscuits",
+            "quantity": 5.0,
+            "unit": "biscuits"
+          },
+          {
+            "name": "Milk",
+            "quantity": 350.0,
+            "unit": "ml"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Bran Flakes + milk",
+    "category": "breakfast",
+    "suitable_for": [
+      "vegetarian",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 300,
+        "components": [
+          {
+            "name": "Bran flakes",
+            "quantity": 55.0,
+            "unit": "g"
+          },
+          {
+            "name": "Milk",
+            "quantity": 200.0,
+            "unit": "ml"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 400,
+        "components": [
+          {
+            "name": "Bran flakes",
+            "quantity": 85.0,
+            "unit": "g"
+          },
+          {
+            "name": "Milk",
+            "quantity": 300.0,
+            "unit": "ml"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 450,
+        "components": [
+          {
+            "name": "Bran flakes",
+            "quantity": 100.0,
+            "unit": "g"
+          },
+          {
+            "name": "Milk",
+            "quantity": 350.0,
+            "unit": "ml"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Cornflakes + milk",
+    "category": "breakfast",
+    "suitable_for": [
+      "vegetarian",
+      "egg-free",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 300,
+        "components": [
+          {
+            "name": "Cornflakes",
+            "quantity": 55.0,
+            "unit": "g"
+          },
+          {
+            "name": "Milk",
+            "quantity": 200.0,
+            "unit": "ml"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 400,
+        "components": [
+          {
+            "name": "Cornflakes",
+            "quantity": 85.0,
+            "unit": "g"
+          },
+          {
+            "name": "Milk",
+            "quantity": 300.0,
+            "unit": "ml"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 450,
+        "components": [
+          {
+            "name": "Cornflakes",
+            "quantity": 100.0,
+            "unit": "g"
+          },
+          {
+            "name": "Milk",
+            "quantity": 350.0,
+            "unit": "ml"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Greek yogurt + granola",
+    "category": "breakfast",
+    "suitable_for": [
+      "vegetarian",
+      "egg-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 300,
+        "components": [
+          {
+            "name": "Greek yogurt",
+            "quantity": 200.0,
+            "unit": "g"
+          },
+          {
+            "name": "Granola",
+            "quantity": 25.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 400,
+        "components": [
+          {
+            "name": "Greek yogurt",
+            "quantity": 250.0,
+            "unit": "g"
+          },
+          {
+            "name": "Granola",
+            "quantity": 45.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 450,
+        "components": [
+          {
+            "name": "Greek yogurt",
+            "quantity": 300.0,
+            "unit": "g"
+          },
+          {
+            "name": "Granola",
+            "quantity": 50.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Chicken Wraps",
+    "category": "lunch",
+    "suitable_for": [
+      "dairy-free",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 492,
+        "components": [
+          {
+            "name": "Cooked chicken",
+            "quantity": 100.0,
+            "unit": "g"
+          },
+          {
+            "name": "Wraps",
+            "quantity": 1.5,
+            "unit": "wraps"
+          },
+          {
+            "name": "Salad",
+            "quantity": 80.0,
+            "unit": "g"
+          },
+          {
+            "name": "Light mayo",
+            "quantity": 15.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 728,
+        "components": [
+          {
+            "name": "Cooked chicken",
+            "quantity": 170.0,
+            "unit": "g"
+          },
+          {
+            "name": "Wraps",
+            "quantity": 2.0,
+            "unit": "wraps"
+          },
+          {
+            "name": "Salad",
+            "quantity": 100.0,
+            "unit": "g"
+          },
+          {
+            "name": "Light mayo",
+            "quantity": 25.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 836,
+        "components": [
+          {
+            "name": "Cooked chicken",
+            "quantity": 170.0,
+            "unit": "g"
+          },
+          {
+            "name": "Wraps",
+            "quantity": 2.5,
+            "unit": "wraps"
+          },
+          {
+            "name": "Salad",
+            "quantity": 120.0,
+            "unit": "g"
+          },
+          {
+            "name": "Light mayo",
+            "quantity": 30.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Ham and Cheese Sandwiches",
+    "category": "lunch",
+    "suitable_for": [
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 508,
+        "components": [
+          {
+            "name": "Bread",
+            "quantity": 120.0,
+            "unit": "g"
+          },
+          {
+            "name": "Ham",
+            "quantity": 50.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cheese",
+            "quantity": 25.0,
+            "unit": "g"
+          },
+          {
+            "name": "Salad",
+            "quantity": 40.0,
+            "unit": "g"
+          },
+          {
+            "name": "Light mayo",
+            "quantity": 10.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 744,
+        "components": [
+          {
+            "name": "Bread",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Ham",
+            "quantity": 70.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cheese",
+            "quantity": 35.0,
+            "unit": "g"
+          },
+          {
+            "name": "Salad",
+            "quantity": 60.0,
+            "unit": "g"
+          },
+          {
+            "name": "Light mayo",
+            "quantity": 15.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 860,
+        "components": [
+          {
+            "name": "Bread",
+            "quantity": 200.0,
+            "unit": "g"
+          },
+          {
+            "name": "Ham",
+            "quantity": 90.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cheese",
+            "quantity": 40.0,
+            "unit": "g"
+          },
+          {
+            "name": "Salad",
+            "quantity": 80.0,
+            "unit": "g"
+          },
+          {
+            "name": "Light mayo",
+            "quantity": 20.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Sandwiches",
+    "category": "lunch",
+    "suitable_for": [
+      "dairy-free",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 500,
+        "components": [
+          {
+            "name": "Bread",
+            "quantity": 120.0,
+            "unit": "g"
+          },
+          {
+            "name": "Sandwich filling protein",
+            "quantity": 100.0,
+            "unit": "g"
+          },
+          {
+            "name": "Salad",
+            "quantity": 40.0,
+            "unit": "g"
+          },
+          {
+            "name": "Light mayo",
+            "quantity": 10.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 750,
+        "components": [
+          {
+            "name": "Bread",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Sandwich filling protein",
+            "quantity": 150.0,
+            "unit": "g"
+          },
+          {
+            "name": "Salad",
+            "quantity": 60.0,
+            "unit": "g"
+          },
+          {
+            "name": "Light mayo",
+            "quantity": 15.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 850,
+        "components": [
+          {
+            "name": "Bread",
+            "quantity": 200.0,
+            "unit": "g"
+          },
+          {
+            "name": "Sandwich filling protein",
+            "quantity": 170.0,
+            "unit": "g"
+          },
+          {
+            "name": "Salad",
+            "quantity": 80.0,
+            "unit": "g"
+          },
+          {
+            "name": "Light mayo",
+            "quantity": 20.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Beans on Toast",
+    "category": "lunch",
+    "suitable_for": [
+      "vegetarian",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 505,
+        "components": [
+          {
+            "name": "Bread",
+            "quantity": 100.0,
+            "unit": "g"
+          },
+          {
+            "name": "Baked beans",
+            "quantity": 250.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cheese",
+            "quantity": 15.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 748,
+        "components": [
+          {
+            "name": "Bread",
+            "quantity": 150.0,
+            "unit": "g"
+          },
+          {
+            "name": "Baked beans",
+            "quantity": 350.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cheese",
+            "quantity": 25.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 846,
+        "components": [
+          {
+            "name": "Bread",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Baked beans",
+            "quantity": 380.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cheese",
+            "quantity": 25.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Soup and bread",
+    "category": "lunch",
+    "suitable_for": [
+      "vegetarian",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 512,
+        "components": [
+          {
+            "name": "Soup",
+            "quantity": 350.0,
+            "unit": "g"
+          },
+          {
+            "name": "Bread",
+            "quantity": 120.0,
+            "unit": "g"
+          },
+          {
+            "name": "Butter or spread",
+            "quantity": 10.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 738,
+        "components": [
+          {
+            "name": "Soup",
+            "quantity": 450.0,
+            "unit": "g"
+          },
+          {
+            "name": "Bread",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Butter or spread",
+            "quantity": 15.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 843,
+        "components": [
+          {
+            "name": "Soup",
+            "quantity": 500.0,
+            "unit": "g"
+          },
+          {
+            "name": "Bread",
+            "quantity": 200.0,
+            "unit": "g"
+          },
+          {
+            "name": "Butter or spread",
+            "quantity": 20.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Jacket Potato with Tuna Mayo",
+    "category": "lunch",
+    "suitable_for": [
+      "gluten-free",
+      "nut-free",
+      "egg-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 490,
+        "components": [
+          {
+            "name": "Cooked potato",
+            "quantity": 350.0,
+            "unit": "g"
+          },
+          {
+            "name": "Drained tuna",
+            "quantity": 100.0,
+            "unit": "g"
+          },
+          {
+            "name": "Light mayo",
+            "quantity": 20.0,
+            "unit": "g"
+          },
+          {
+            "name": "Side salad",
+            "quantity": 80.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 772,
+        "components": [
+          {
+            "name": "Cooked potato",
+            "quantity": 600.0,
+            "unit": "g"
+          },
+          {
+            "name": "Drained tuna",
+            "quantity": 140.0,
+            "unit": "g"
+          },
+          {
+            "name": "Light mayo",
+            "quantity": 25.0,
+            "unit": "g"
+          },
+          {
+            "name": "Side salad",
+            "quantity": 100.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 856,
+        "components": [
+          {
+            "name": "Cooked potato",
+            "quantity": 650.0,
+            "unit": "g"
+          },
+          {
+            "name": "Drained tuna",
+            "quantity": 160.0,
+            "unit": "g"
+          },
+          {
+            "name": "Light mayo",
+            "quantity": 30.0,
+            "unit": "g"
+          },
+          {
+            "name": "Side salad",
+            "quantity": 120.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Cheese on Toast",
+    "category": "lunch",
+    "suitable_for": [
+      "vegetarian",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 499,
+        "components": [
+          {
+            "name": "Bread",
+            "quantity": 110.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cheese",
+            "quantity": 50.0,
+            "unit": "g"
+          },
+          {
+            "name": "Tomato or chutney",
+            "quantity": 20.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 756,
+        "components": [
+          {
+            "name": "Bread",
+            "quantity": 160.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cheese",
+            "quantity": 80.0,
+            "unit": "g"
+          },
+          {
+            "name": "Tomato or chutney",
+            "quantity": 30.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 831,
+        "components": [
+          {
+            "name": "Bread",
+            "quantity": 190.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cheese",
+            "quantity": 80.0,
+            "unit": "g"
+          },
+          {
+            "name": "Tomato or chutney",
+            "quantity": 30.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Chicken Rice",
+    "category": "dinner",
+    "suitable_for": [
+      "gluten-free",
+      "dairy-free",
+      "egg-free",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 529,
+        "components": [
+          {
+            "name": "Cooked chicken",
+            "quantity": 105.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 165.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked veg",
+            "quantity": 150.0,
+            "unit": "g"
+          },
+          {
+            "name": "Oil or sauce",
+            "quantity": 10.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 753,
+        "components": [
+          {
+            "name": "Cooked chicken",
+            "quantity": 155.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 240.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked veg",
+            "quantity": 200.0,
+            "unit": "g"
+          },
+          {
+            "name": "Oil or sauce",
+            "quantity": 13.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 869,
+        "components": [
+          {
+            "name": "Cooked chicken",
+            "quantity": 170.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 270.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked veg",
+            "quantity": 250.0,
+            "unit": "g"
+          },
+          {
+            "name": "Oil or sauce",
+            "quantity": 17.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Chicken Couscous",
+    "category": "dinner",
+    "suitable_for": [
+      "dairy-free",
+      "egg-free",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 524,
+        "components": [
+          {
+            "name": "Cooked chicken",
+            "quantity": 130.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked couscous",
+            "quantity": 220.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked veg",
+            "quantity": 180.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 744,
+        "components": [
+          {
+            "name": "Cooked chicken",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked couscous",
+            "quantity": 330.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked veg",
+            "quantity": 220.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 874,
+        "components": [
+          {
+            "name": "Cooked chicken",
+            "quantity": 210.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked couscous",
+            "quantity": 390.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked veg",
+            "quantity": 260.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Turkey Pasta",
+    "category": "dinner",
+    "suitable_for": [
+      "dairy-free",
+      "egg-free",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 535,
+        "components": [
+          {
+            "name": "Cooked turkey",
+            "quantity": 110.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked pasta",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Veg",
+            "quantity": 100.0,
+            "unit": "g"
+          },
+          {
+            "name": "Passata sauce",
+            "quantity": 100.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 793,
+        "components": [
+          {
+            "name": "Cooked turkey",
+            "quantity": 160.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked pasta",
+            "quantity": 280.0,
+            "unit": "g"
+          },
+          {
+            "name": "Veg",
+            "quantity": 120.0,
+            "unit": "g"
+          },
+          {
+            "name": "Passata sauce",
+            "quantity": 130.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 890,
+        "components": [
+          {
+            "name": "Cooked turkey",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked pasta",
+            "quantity": 310.0,
+            "unit": "g"
+          },
+          {
+            "name": "Veg",
+            "quantity": 150.0,
+            "unit": "g"
+          },
+          {
+            "name": "Passata sauce",
+            "quantity": 150.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Chicken and Potatoes",
+    "category": "dinner",
+    "suitable_for": [
+      "gluten-free",
+      "dairy-free",
+      "egg-free",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 544,
+        "components": [
+          {
+            "name": "Cooked chicken",
+            "quantity": 140.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked potatoes",
+            "quantity": 300.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked veg",
+            "quantity": 150.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 801,
+        "components": [
+          {
+            "name": "Cooked chicken",
+            "quantity": 190.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked potatoes",
+            "quantity": 480.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked veg",
+            "quantity": 200.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 912,
+        "components": [
+          {
+            "name": "Cooked chicken",
+            "quantity": 220.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked potatoes",
+            "quantity": 530.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked veg",
+            "quantity": 250.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Beef Chilli with Rice",
+    "category": "dinner",
+    "suitable_for": [
+      "gluten-free",
+      "dairy-free",
+      "egg-free",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 517,
+        "components": [
+          {
+            "name": "Cooked beef chilli",
+            "quantity": 200.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 140.0,
+            "unit": "g"
+          },
+          {
+            "name": "Extra veg",
+            "quantity": 100.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 765,
+        "components": [
+          {
+            "name": "Cooked beef chilli",
+            "quantity": 300.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 210.0,
+            "unit": "g"
+          },
+          {
+            "name": "Extra veg",
+            "quantity": 120.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 890,
+        "components": [
+          {
+            "name": "Cooked beef chilli",
+            "quantity": 350.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 240.0,
+            "unit": "g"
+          },
+          {
+            "name": "Extra veg",
+            "quantity": 150.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Chicken Stir Fry",
+    "category": "dinner",
+    "suitable_for": [
+      "dairy-free",
+      "egg-free",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 529,
+        "components": [
+          {
+            "name": "Cooked chicken",
+            "quantity": 120.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked noodles",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Stir fry veg",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Stir fry sauce",
+            "quantity": 20.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 774,
+        "components": [
+          {
+            "name": "Cooked chicken",
+            "quantity": 170.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked noodles",
+            "quantity": 280.0,
+            "unit": "g"
+          },
+          {
+            "name": "Stir fry veg",
+            "quantity": 220.0,
+            "unit": "g"
+          },
+          {
+            "name": "Stir fry sauce",
+            "quantity": 30.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 895,
+        "components": [
+          {
+            "name": "Cooked chicken",
+            "quantity": 190.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked noodles",
+            "quantity": 330.0,
+            "unit": "g"
+          },
+          {
+            "name": "Stir fry veg",
+            "quantity": 260.0,
+            "unit": "g"
+          },
+          {
+            "name": "Stir fry sauce",
+            "quantity": 35.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Chicken Curry with Rice",
+    "category": "dinner",
+    "suitable_for": [
+      "gluten-free",
+      "egg-free",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 541,
+        "components": [
+          {
+            "name": "Cooked chicken",
+            "quantity": 110.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 150.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked veg",
+            "quantity": 150.0,
+            "unit": "g"
+          },
+          {
+            "name": "Curry sauce",
+            "quantity": 140.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 777,
+        "components": [
+          {
+            "name": "Cooked chicken",
+            "quantity": 160.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 230.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked veg",
+            "quantity": 200.0,
+            "unit": "g"
+          },
+          {
+            "name": "Curry sauce",
+            "quantity": 180.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 896,
+        "components": [
+          {
+            "name": "Cooked chicken",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 270.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked veg",
+            "quantity": 250.0,
+            "unit": "g"
+          },
+          {
+            "name": "Curry sauce",
+            "quantity": 200.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Turkey Meatballs and Pasta",
+    "category": "dinner",
+    "suitable_for": [
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 542,
+        "components": [
+          {
+            "name": "Cooked turkey meatballs",
+            "quantity": 110.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked pasta",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Veg",
+            "quantity": 120.0,
+            "unit": "g"
+          },
+          {
+            "name": "Tomato sauce",
+            "quantity": 100.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 804,
+        "components": [
+          {
+            "name": "Cooked turkey meatballs",
+            "quantity": 160.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked pasta",
+            "quantity": 280.0,
+            "unit": "g"
+          },
+          {
+            "name": "Veg",
+            "quantity": 150.0,
+            "unit": "g"
+          },
+          {
+            "name": "Tomato sauce",
+            "quantity": 130.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 901,
+        "components": [
+          {
+            "name": "Cooked turkey meatballs",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked pasta",
+            "quantity": 310.0,
+            "unit": "g"
+          },
+          {
+            "name": "Veg",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Tomato sauce",
+            "quantity": 150.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Beef and Potato Tray Bake",
+    "category": "dinner",
+    "suitable_for": [
+      "gluten-free",
+      "dairy-free",
+      "egg-free",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 543,
+        "components": [
+          {
+            "name": "Cooked beef",
+            "quantity": 110.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked potatoes",
+            "quantity": 220.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked veg",
+            "quantity": 150.0,
+            "unit": "g"
+          },
+          {
+            "name": "Sauce or gravy",
+            "quantity": 40.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 803,
+        "components": [
+          {
+            "name": "Cooked beef",
+            "quantity": 170.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked potatoes",
+            "quantity": 320.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked veg",
+            "quantity": 200.0,
+            "unit": "g"
+          },
+          {
+            "name": "Sauce or gravy",
+            "quantity": 50.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 878,
+        "components": [
+          {
+            "name": "Cooked beef",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked potatoes",
+            "quantity": 350.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked veg",
+            "quantity": 250.0,
+            "unit": "g"
+          },
+          {
+            "name": "Sauce or gravy",
+            "quantity": 60.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Chia pudding with mango",
+    "category": "breakfast",
+    "suitable_for": [
+      "gluten-free",
+      "dairy-free",
+      "egg-free",
+      "nut-free",
+      "soy-free",
+      "fish-free",
+      "shellfish-free",
+      "vegan",
+      "vegetarian"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 305,
+        "components": [
+          {
+            "name": "Chia seeds",
+            "quantity": 35.0,
+            "unit": "g"
+          },
+          {
+            "name": "Coconut milk",
+            "quantity": 180.0,
+            "unit": "ml"
+          },
+          {
+            "name": "Mango",
+            "quantity": 120.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 405,
+        "components": [
+          {
+            "name": "Chia seeds",
+            "quantity": 45.0,
+            "unit": "g"
+          },
+          {
+            "name": "Coconut milk",
+            "quantity": 250.0,
+            "unit": "ml"
+          },
+          {
+            "name": "Mango",
+            "quantity": 160.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 470,
+        "components": [
+          {
+            "name": "Chia seeds",
+            "quantity": 50.0,
+            "unit": "g"
+          },
+          {
+            "name": "Coconut milk",
+            "quantity": 300.0,
+            "unit": "ml"
+          },
+          {
+            "name": "Mango",
+            "quantity": 180.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Tofu scramble with potatoes",
+    "category": "breakfast",
+    "suitable_for": [
+      "gluten-free",
+      "dairy-free",
+      "egg-free",
+      "nut-free",
+      "fish-free",
+      "shellfish-free",
+      "vegan",
+      "vegetarian"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 320,
+        "components": [
+          {
+            "name": "Firm tofu",
+            "quantity": 140.0,
+            "unit": "g"
+          },
+          {
+            "name": "Potatoes",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Peppers and onions",
+            "quantity": 100.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 430,
+        "components": [
+          {
+            "name": "Firm tofu",
+            "quantity": 200.0,
+            "unit": "g"
+          },
+          {
+            "name": "Potatoes",
+            "quantity": 250.0,
+            "unit": "g"
+          },
+          {
+            "name": "Peppers and onions",
+            "quantity": 140.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 495,
+        "components": [
+          {
+            "name": "Firm tofu",
+            "quantity": 230.0,
+            "unit": "g"
+          },
+          {
+            "name": "Potatoes",
+            "quantity": 290.0,
+            "unit": "g"
+          },
+          {
+            "name": "Peppers and onions",
+            "quantity": 160.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Scrambled eggs on toast",
+    "category": "breakfast",
+    "suitable_for": [
+      "vegetarian",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 315,
+        "components": [
+          {
+            "name": "Eggs",
+            "quantity": 2.0,
+            "unit": "pieces"
+          },
+          {
+            "name": "Bread",
+            "quantity": 90.0,
+            "unit": "g"
+          },
+          {
+            "name": "Butter",
+            "quantity": 8.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 425,
+        "components": [
+          {
+            "name": "Eggs",
+            "quantity": 3.0,
+            "unit": "pieces"
+          },
+          {
+            "name": "Bread",
+            "quantity": 130.0,
+            "unit": "g"
+          },
+          {
+            "name": "Butter",
+            "quantity": 12.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 490,
+        "components": [
+          {
+            "name": "Eggs",
+            "quantity": 4.0,
+            "unit": "pieces"
+          },
+          {
+            "name": "Bread",
+            "quantity": 150.0,
+            "unit": "g"
+          },
+          {
+            "name": "Butter",
+            "quantity": 14.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Smoothie bowl",
+    "category": "breakfast",
+    "suitable_for": [
+      "gluten-free",
+      "dairy-free",
+      "egg-free",
+      "soy-free",
+      "fish-free",
+      "shellfish-free",
+      "vegan",
+      "vegetarian"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 295,
+        "components": [
+          {
+            "name": "Banana",
+            "quantity": 100.0,
+            "unit": "g"
+          },
+          {
+            "name": "Frozen berries",
+            "quantity": 120.0,
+            "unit": "g"
+          },
+          {
+            "name": "Pumpkin seeds",
+            "quantity": 18.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 405,
+        "components": [
+          {
+            "name": "Banana",
+            "quantity": 140.0,
+            "unit": "g"
+          },
+          {
+            "name": "Frozen berries",
+            "quantity": 160.0,
+            "unit": "g"
+          },
+          {
+            "name": "Pumpkin seeds",
+            "quantity": 28.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 470,
+        "components": [
+          {
+            "name": "Banana",
+            "quantity": 160.0,
+            "unit": "g"
+          },
+          {
+            "name": "Frozen berries",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Pumpkin seeds",
+            "quantity": 34.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Cottage cheese fruit bowl",
+    "category": "breakfast",
+    "suitable_for": [
+      "gluten-free",
+      "vegetarian",
+      "egg-free",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 290,
+        "components": [
+          {
+            "name": "Cottage cheese",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Pineapple",
+            "quantity": 120.0,
+            "unit": "g"
+          },
+          {
+            "name": "Honey",
+            "quantity": 10.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 390,
+        "components": [
+          {
+            "name": "Cottage cheese",
+            "quantity": 250.0,
+            "unit": "g"
+          },
+          {
+            "name": "Pineapple",
+            "quantity": 160.0,
+            "unit": "g"
+          },
+          {
+            "name": "Honey",
+            "quantity": 15.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 455,
+        "components": [
+          {
+            "name": "Cottage cheese",
+            "quantity": 300.0,
+            "unit": "g"
+          },
+          {
+            "name": "Pineapple",
+            "quantity": 190.0,
+            "unit": "g"
+          },
+          {
+            "name": "Honey",
+            "quantity": 18.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Gluten-free porridge with banana",
+    "category": "breakfast",
+    "suitable_for": [
+      "gluten-free",
+      "vegetarian",
+      "egg-free",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 300,
+        "components": [
+          {
+            "name": "Gluten-free oats",
+            "quantity": 45.0,
+            "unit": "g"
+          },
+          {
+            "name": "Milk",
+            "quantity": 220.0,
+            "unit": "ml"
+          },
+          {
+            "name": "Banana",
+            "quantity": 90.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 410,
+        "components": [
+          {
+            "name": "Gluten-free oats",
+            "quantity": 65.0,
+            "unit": "g"
+          },
+          {
+            "name": "Milk",
+            "quantity": 300.0,
+            "unit": "ml"
+          },
+          {
+            "name": "Banana",
+            "quantity": 120.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 475,
+        "components": [
+          {
+            "name": "Gluten-free oats",
+            "quantity": 75.0,
+            "unit": "g"
+          },
+          {
+            "name": "Milk",
+            "quantity": 350.0,
+            "unit": "ml"
+          },
+          {
+            "name": "Banana",
+            "quantity": 140.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Breakfast burrito bowl",
+    "category": "breakfast",
+    "suitable_for": [
+      "gluten-free",
+      "dairy-free",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 330,
+        "components": [
+          {
+            "name": "Eggs",
+            "quantity": 2.0,
+            "unit": "pieces"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 120.0,
+            "unit": "g"
+          },
+          {
+            "name": "Black beans",
+            "quantity": 90.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 440,
+        "components": [
+          {
+            "name": "Eggs",
+            "quantity": 3.0,
+            "unit": "pieces"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 170.0,
+            "unit": "g"
+          },
+          {
+            "name": "Black beans",
+            "quantity": 120.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 505,
+        "components": [
+          {
+            "name": "Eggs",
+            "quantity": 4.0,
+            "unit": "pieces"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 200.0,
+            "unit": "g"
+          },
+          {
+            "name": "Black beans",
+            "quantity": 140.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Quinoa chickpea salad",
+    "category": "lunch",
+    "suitable_for": [
+      "gluten-free",
+      "dairy-free",
+      "egg-free",
+      "nut-free",
+      "soy-free",
+      "fish-free",
+      "shellfish-free",
+      "vegan",
+      "vegetarian"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 500,
+        "components": [
+          {
+            "name": "Cooked quinoa",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Chickpeas",
+            "quantity": 110.0,
+            "unit": "g"
+          },
+          {
+            "name": "Chopped vegetables",
+            "quantity": 120.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 730,
+        "components": [
+          {
+            "name": "Cooked quinoa",
+            "quantity": 260.0,
+            "unit": "g"
+          },
+          {
+            "name": "Chickpeas",
+            "quantity": 150.0,
+            "unit": "g"
+          },
+          {
+            "name": "Chopped vegetables",
+            "quantity": 160.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 845,
+        "components": [
+          {
+            "name": "Cooked quinoa",
+            "quantity": 300.0,
+            "unit": "g"
+          },
+          {
+            "name": "Chickpeas",
+            "quantity": 170.0,
+            "unit": "g"
+          },
+          {
+            "name": "Chopped vegetables",
+            "quantity": 190.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Rice noodle salad with chicken",
+    "category": "lunch",
+    "suitable_for": [
+      "gluten-free",
+      "dairy-free",
+      "egg-free",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 505,
+        "components": [
+          {
+            "name": "Cooked rice noodles",
+            "quantity": 170.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked chicken",
+            "quantity": 110.0,
+            "unit": "g"
+          },
+          {
+            "name": "Crunchy vegetables",
+            "quantity": 120.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 745,
+        "components": [
+          {
+            "name": "Cooked rice noodles",
+            "quantity": 250.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked chicken",
+            "quantity": 160.0,
+            "unit": "g"
+          },
+          {
+            "name": "Crunchy vegetables",
+            "quantity": 170.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 852,
+        "components": [
+          {
+            "name": "Cooked rice noodles",
+            "quantity": 290.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked chicken",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Crunchy vegetables",
+            "quantity": 190.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Lentil soup pot",
+    "category": "lunch",
+    "suitable_for": [
+      "gluten-free",
+      "dairy-free",
+      "egg-free",
+      "nut-free",
+      "soy-free",
+      "fish-free",
+      "shellfish-free",
+      "vegan",
+      "vegetarian"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 485,
+        "components": [
+          {
+            "name": "Lentil soup",
+            "quantity": 420.0,
+            "unit": "g"
+          },
+          {
+            "name": "Potatoes",
+            "quantity": 120.0,
+            "unit": "g"
+          },
+          {
+            "name": "Spinach",
+            "quantity": 60.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 725,
+        "components": [
+          {
+            "name": "Lentil soup",
+            "quantity": 560.0,
+            "unit": "g"
+          },
+          {
+            "name": "Potatoes",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Spinach",
+            "quantity": 90.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 835,
+        "components": [
+          {
+            "name": "Lentil soup",
+            "quantity": 650.0,
+            "unit": "g"
+          },
+          {
+            "name": "Potatoes",
+            "quantity": 210.0,
+            "unit": "g"
+          },
+          {
+            "name": "Spinach",
+            "quantity": 110.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Hummus veggie pita",
+    "category": "lunch",
+    "suitable_for": [
+      "dairy-free",
+      "egg-free",
+      "nut-free",
+      "soy-free",
+      "fish-free",
+      "shellfish-free",
+      "vegan",
+      "vegetarian"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 495,
+        "components": [
+          {
+            "name": "Pita bread",
+            "quantity": 100.0,
+            "unit": "g"
+          },
+          {
+            "name": "Hummus",
+            "quantity": 60.0,
+            "unit": "g"
+          },
+          {
+            "name": "Salad vegetables",
+            "quantity": 140.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 735,
+        "components": [
+          {
+            "name": "Pita bread",
+            "quantity": 150.0,
+            "unit": "g"
+          },
+          {
+            "name": "Hummus",
+            "quantity": 90.0,
+            "unit": "g"
+          },
+          {
+            "name": "Salad vegetables",
+            "quantity": 180.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 845,
+        "components": [
+          {
+            "name": "Pita bread",
+            "quantity": 175.0,
+            "unit": "g"
+          },
+          {
+            "name": "Hummus",
+            "quantity": 105.0,
+            "unit": "g"
+          },
+          {
+            "name": "Salad vegetables",
+            "quantity": 210.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Turkey lettuce cups",
+    "category": "lunch",
+    "suitable_for": [
+      "gluten-free",
+      "dairy-free",
+      "egg-free",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 495,
+        "components": [
+          {
+            "name": "Cooked turkey mince",
+            "quantity": 120.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 150.0,
+            "unit": "g"
+          },
+          {
+            "name": "Lettuce leaves",
+            "quantity": 100.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 740,
+        "components": [
+          {
+            "name": "Cooked turkey mince",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 230.0,
+            "unit": "g"
+          },
+          {
+            "name": "Lettuce leaves",
+            "quantity": 130.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 850,
+        "components": [
+          {
+            "name": "Cooked turkey mince",
+            "quantity": 210.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 260.0,
+            "unit": "g"
+          },
+          {
+            "name": "Lettuce leaves",
+            "quantity": 150.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Falafel salad box",
+    "category": "lunch",
+    "suitable_for": [
+      "gluten-free",
+      "dairy-free",
+      "egg-free",
+      "nut-free",
+      "soy-free",
+      "fish-free",
+      "shellfish-free",
+      "vegan",
+      "vegetarian"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 500,
+        "components": [
+          {
+            "name": "Baked falafel",
+            "quantity": 130.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 120.0,
+            "unit": "g"
+          },
+          {
+            "name": "Salad vegetables",
+            "quantity": 150.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 735,
+        "components": [
+          {
+            "name": "Baked falafel",
+            "quantity": 190.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Salad vegetables",
+            "quantity": 190.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 845,
+        "components": [
+          {
+            "name": "Baked falafel",
+            "quantity": 220.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 210.0,
+            "unit": "g"
+          },
+          {
+            "name": "Salad vegetables",
+            "quantity": 220.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Tuna rice bowl",
+    "category": "lunch",
+    "suitable_for": [
+      "gluten-free",
+      "dairy-free",
+      "egg-free",
+      "nut-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 490,
+        "components": [
+          {
+            "name": "Tuna",
+            "quantity": 100.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 160.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cucumber and tomatoes",
+            "quantity": 130.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 730,
+        "components": [
+          {
+            "name": "Tuna",
+            "quantity": 150.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 240.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cucumber and tomatoes",
+            "quantity": 170.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 840,
+        "components": [
+          {
+            "name": "Tuna",
+            "quantity": 170.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 280.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cucumber and tomatoes",
+            "quantity": 190.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Salmon with potatoes and greens",
+    "category": "dinner",
+    "suitable_for": [
+      "gluten-free",
+      "dairy-free",
+      "egg-free",
+      "nut-free",
+      "soy-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 535,
+        "components": [
+          {
+            "name": "Salmon fillet",
+            "quantity": 120.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked potatoes",
+            "quantity": 230.0,
+            "unit": "g"
+          },
+          {
+            "name": "Green vegetables",
+            "quantity": 160.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 790,
+        "components": [
+          {
+            "name": "Salmon fillet",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked potatoes",
+            "quantity": 330.0,
+            "unit": "g"
+          },
+          {
+            "name": "Green vegetables",
+            "quantity": 210.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 900,
+        "components": [
+          {
+            "name": "Salmon fillet",
+            "quantity": 210.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked potatoes",
+            "quantity": 370.0,
+            "unit": "g"
+          },
+          {
+            "name": "Green vegetables",
+            "quantity": 240.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Lentil coconut curry",
+    "category": "dinner",
+    "suitable_for": [
+      "gluten-free",
+      "dairy-free",
+      "egg-free",
+      "nut-free",
+      "soy-free",
+      "fish-free",
+      "shellfish-free",
+      "vegan",
+      "vegetarian"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 525,
+        "components": [
+          {
+            "name": "Lentil curry",
+            "quantity": 260.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 150.0,
+            "unit": "g"
+          },
+          {
+            "name": "Roasted vegetables",
+            "quantity": 150.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 770,
+        "components": [
+          {
+            "name": "Lentil curry",
+            "quantity": 380.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 220.0,
+            "unit": "g"
+          },
+          {
+            "name": "Roasted vegetables",
+            "quantity": 210.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 885,
+        "components": [
+          {
+            "name": "Lentil curry",
+            "quantity": 430.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 260.0,
+            "unit": "g"
+          },
+          {
+            "name": "Roasted vegetables",
+            "quantity": 240.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Stuffed peppers with rice and beef",
+    "category": "dinner",
+    "suitable_for": [
+      "gluten-free",
+      "dairy-free",
+      "egg-free",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 530,
+        "components": [
+          {
+            "name": "Cooked beef mince",
+            "quantity": 120.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 150.0,
+            "unit": "g"
+          },
+          {
+            "name": "Pepper halves",
+            "quantity": 180.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 780,
+        "components": [
+          {
+            "name": "Cooked beef mince",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 230.0,
+            "unit": "g"
+          },
+          {
+            "name": "Pepper halves",
+            "quantity": 230.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 895,
+        "components": [
+          {
+            "name": "Cooked beef mince",
+            "quantity": 210.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 260.0,
+            "unit": "g"
+          },
+          {
+            "name": "Pepper halves",
+            "quantity": 260.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Tofu noodle bowl",
+    "category": "dinner",
+    "suitable_for": [
+      "gluten-free",
+      "dairy-free",
+      "egg-free",
+      "nut-free",
+      "fish-free",
+      "shellfish-free",
+      "vegan",
+      "vegetarian"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 520,
+        "components": [
+          {
+            "name": "Firm tofu",
+            "quantity": 140.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice noodles",
+            "quantity": 170.0,
+            "unit": "g"
+          },
+          {
+            "name": "Stir fry vegetables",
+            "quantity": 180.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 765,
+        "components": [
+          {
+            "name": "Firm tofu",
+            "quantity": 210.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice noodles",
+            "quantity": 250.0,
+            "unit": "g"
+          },
+          {
+            "name": "Stir fry vegetables",
+            "quantity": 230.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 880,
+        "components": [
+          {
+            "name": "Firm tofu",
+            "quantity": 240.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice noodles",
+            "quantity": 290.0,
+            "unit": "g"
+          },
+          {
+            "name": "Stir fry vegetables",
+            "quantity": 260.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Chicken fajita bowl",
+    "category": "dinner",
+    "suitable_for": [
+      "gluten-free",
+      "dairy-free",
+      "egg-free",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 535,
+        "components": [
+          {
+            "name": "Cooked chicken",
+            "quantity": 120.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 150.0,
+            "unit": "g"
+          },
+          {
+            "name": "Peppers and onions",
+            "quantity": 170.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 785,
+        "components": [
+          {
+            "name": "Cooked chicken",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 230.0,
+            "unit": "g"
+          },
+          {
+            "name": "Peppers and onions",
+            "quantity": 220.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 900,
+        "components": [
+          {
+            "name": "Cooked chicken",
+            "quantity": 210.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 260.0,
+            "unit": "g"
+          },
+          {
+            "name": "Peppers and onions",
+            "quantity": 250.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Turkey burger bowl",
+    "category": "dinner",
+    "suitable_for": [
+      "gluten-free",
+      "dairy-free",
+      "egg-free",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 540,
+        "components": [
+          {
+            "name": "Turkey burger",
+            "quantity": 120.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked potatoes",
+            "quantity": 220.0,
+            "unit": "g"
+          },
+          {
+            "name": "Salad vegetables",
+            "quantity": 180.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 790,
+        "components": [
+          {
+            "name": "Turkey burger",
+            "quantity": 180.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked potatoes",
+            "quantity": 330.0,
+            "unit": "g"
+          },
+          {
+            "name": "Salad vegetables",
+            "quantity": 230.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 900,
+        "components": [
+          {
+            "name": "Turkey burger",
+            "quantity": 210.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked potatoes",
+            "quantity": 370.0,
+            "unit": "g"
+          },
+          {
+            "name": "Salad vegetables",
+            "quantity": 260.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Baked cod with sweet potato",
+    "category": "dinner",
+    "suitable_for": [
+      "gluten-free",
+      "dairy-free",
+      "egg-free",
+      "nut-free",
+      "soy-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 525,
+        "components": [
+          {
+            "name": "Cod fillet",
+            "quantity": 130.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked sweet potato",
+            "quantity": 230.0,
+            "unit": "g"
+          },
+          {
+            "name": "Green beans",
+            "quantity": 160.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 775,
+        "components": [
+          {
+            "name": "Cod fillet",
+            "quantity": 190.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked sweet potato",
+            "quantity": 340.0,
+            "unit": "g"
+          },
+          {
+            "name": "Green beans",
+            "quantity": 210.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 885,
+        "components": [
+          {
+            "name": "Cod fillet",
+            "quantity": 220.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked sweet potato",
+            "quantity": 380.0,
+            "unit": "g"
+          },
+          {
+            "name": "Green beans",
+            "quantity": 240.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Veggie chilli with rice",
+    "category": "dinner",
+    "suitable_for": [
+      "gluten-free",
+      "dairy-free",
+      "egg-free",
+      "nut-free",
+      "soy-free",
+      "fish-free",
+      "shellfish-free",
+      "vegan",
+      "vegetarian"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 520,
+        "components": [
+          {
+            "name": "Veggie chilli",
+            "quantity": 250.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 150.0,
+            "unit": "g"
+          },
+          {
+            "name": "Extra vegetables",
+            "quantity": 150.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 770,
+        "components": [
+          {
+            "name": "Veggie chilli",
+            "quantity": 370.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 220.0,
+            "unit": "g"
+          },
+          {
+            "name": "Extra vegetables",
+            "quantity": 210.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 885,
+        "components": [
+          {
+            "name": "Veggie chilli",
+            "quantity": 430.0,
+            "unit": "g"
+          },
+          {
+            "name": "Cooked rice",
+            "quantity": 260.0,
+            "unit": "g"
+          },
+          {
+            "name": "Extra vegetables",
+            "quantity": 240.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Creamy mushroom pasta",
+    "category": "dinner",
+    "suitable_for": [
+      "vegetarian",
+      "nut-free",
+      "fish-free",
+      "shellfish-free"
+    ],
+    "profiles": {
+      "1500": {
+        "calories": 530,
+        "components": [
+          {
+            "name": "Cooked pasta",
+            "quantity": 190.0,
+            "unit": "g"
+          },
+          {
+            "name": "Mushrooms",
+            "quantity": 140.0,
+            "unit": "g"
+          },
+          {
+            "name": "Creamy sauce",
+            "quantity": 110.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2200": {
+        "calories": 785,
+        "components": [
+          {
+            "name": "Cooked pasta",
+            "quantity": 280.0,
+            "unit": "g"
+          },
+          {
+            "name": "Mushrooms",
+            "quantity": 190.0,
+            "unit": "g"
+          },
+          {
+            "name": "Creamy sauce",
+            "quantity": 150.0,
+            "unit": "g"
+          }
+        ]
+      },
+      "2500": {
+        "calories": 900,
+        "components": [
+          {
+            "name": "Cooked pasta",
+            "quantity": 320.0,
+            "unit": "g"
+          },
+          {
+            "name": "Mushrooms",
+            "quantity": 220.0,
+            "unit": "g"
+          },
+          {
+            "name": "Creamy sauce",
+            "quantity": 170.0,
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  }
+]

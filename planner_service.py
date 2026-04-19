@@ -9,9 +9,9 @@ from reportlab.lib import colors
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
 from reportlab.lib.units import mm
-from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
+from reportlab.platypus import PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
-from planner_data import DAY_NAMES, MEALS_BY_NAME, MEAL_SPLIT_RATIOS, PROFILE_CALORIES
+from planner_data import DAY_NAMES, MEAL_SPLIT_RATIOS, PROFILE_CALORIES, get_meals_by_name
 
 
 @dataclass(frozen=True)
@@ -56,8 +56,9 @@ def format_quantity(quantity: float, unit: str) -> str:
     return f"{rounded:.1f} {unit}"
 
 
-def scale_meal(meal_name: str, daily_calories: int) -> dict[str, Any]:
-    meal = MEALS_BY_NAME[meal_name]
+def scale_meal(meal_name: str, daily_calories: int, meal_lookup: dict[str, dict] | None = None) -> dict[str, Any]:
+    lookup = meal_lookup or get_meals_by_name()
+    meal = lookup[meal_name]
     lower_key, upper_key = get_anchor_profiles(daily_calories)
     lower_profile = meal["profiles"][lower_key]
     upper_profile = meal["profiles"][upper_key]
@@ -93,6 +94,7 @@ def scale_meal(meal_name: str, daily_calories: int) -> dict[str, Any]:
     return {
         "name": meal_name,
         "category": meal["category"],
+        "suitable_for": meal.get("suitable_for", []),
         "calories": calories,
         "components": components,
     }
@@ -153,15 +155,17 @@ def build_shopping_list(items: defaultdict[tuple[str, str], float]) -> list[str]
 
 
 def build_portion_summary(plan_request: PlanRequest) -> dict[str, list[dict[str, Any]]]:
+    meal_lookup = get_meals_by_name()
     return {
-        "breakfasts": [scale_meal(name, plan_request.daily_calories) for name in plan_request.breakfasts],
-        "lunches": [scale_meal(name, plan_request.daily_calories) for name in plan_request.lunches],
-        "dinners": [scale_meal(name, plan_request.daily_calories) for name in plan_request.dinners],
+        "breakfasts": [scale_meal(name, plan_request.daily_calories, meal_lookup) for name in plan_request.breakfasts],
+        "lunches": [scale_meal(name, plan_request.daily_calories, meal_lookup) for name in plan_request.lunches],
+        "dinners": [scale_meal(name, plan_request.daily_calories, meal_lookup) for name in plan_request.dinners],
         "snack": [get_snack_plan(plan_request.daily_calories)],
     }
 
 
 def build_four_week_plan(plan_request: PlanRequest) -> dict[str, Any]:
+    meal_lookup = get_meals_by_name()
     weeks = []
     for week_index in range(4):
         breakfast_rows = [rotate_pick(plan_request.breakfasts, (week_index * 7) + day_index) for day_index in range(7)]
@@ -182,9 +186,9 @@ def build_four_week_plan(plan_request: PlanRequest) -> dict[str, Any]:
                     "dinner": dinner_name,
                 }
             )
-            add_to_shopping_list(shopping, scale_meal(breakfast_name, plan_request.daily_calories))
-            add_to_shopping_list(shopping, scale_meal(lunch_name, plan_request.daily_calories))
-            add_to_shopping_list(shopping, scale_meal(dinner_name, plan_request.daily_calories))
+            add_to_shopping_list(shopping, scale_meal(breakfast_name, plan_request.daily_calories, meal_lookup))
+            add_to_shopping_list(shopping, scale_meal(lunch_name, plan_request.daily_calories, meal_lookup))
+            add_to_shopping_list(shopping, scale_meal(dinner_name, plan_request.daily_calories, meal_lookup))
             add_to_shopping_list(shopping, get_snack_plan(plan_request.daily_calories))
 
         weeks.append(
@@ -251,9 +255,14 @@ def build_plan_pdf(plan: dict[str, Any]) -> bytes:
     for label, meals in (("Breakfast options", plan["portion_summary"]["breakfasts"]), ("Lunch options", plan["portion_summary"]["lunches"]), ("Dinner options", plan["portion_summary"]["dinners"]), ("Snack", plan["portion_summary"]["snack"])):
         story.append(Paragraph(label, styles["heading"]))
         for meal in meals:
+            suitability = ""
+            if meal.get("suitable_for"):
+                suitability = f" Suitable for: {', '.join(meal['suitable_for'])}."
             components = ", ".join(component["display"] + " " + component["name"].lower() for component in meal["components"])
-            story.append(Paragraph(f"<b>{meal['name']}</b> ({meal['calories']} kcal): {components}", styles["body"]))
+            story.append(Paragraph(f"<b>{meal['name']}</b> ({meal['calories']} kcal): {components}.{suitability}", styles["body"]))
         story.append(Spacer(1, 4))
+
+    story.append(PageBreak())
 
     for week in plan["weeks"]:
         story.append(Paragraph(f"Week {week['number']}", styles["heading"]))
@@ -262,7 +271,8 @@ def build_plan_pdf(plan: dict[str, Any]) -> bytes:
         story.append(Paragraph("Weekly shopping list", styles["subheading"]))
         for line in week["shopping_list"]:
             story.append(Paragraph(f"• {line}", styles["body"]))
-        story.append(Spacer(1, 8))
+        if week["number"] != len(plan["weeks"]):
+            story.append(PageBreak())
 
     doc.build(story)
     return buffer.getvalue()
