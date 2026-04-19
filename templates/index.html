@@ -16,16 +16,33 @@
       </nav>
       <p class="eyebrow">Diet planner app</p>
       <h1>Build a printable 4-week meal plan</h1>
-      <p class="intro">Pick the meals you want to repeat, set a daily calorie target, preview the plan, and download a print-ready PDF.</p>
+      <p class="intro">Pick the meals you want to repeat, set calorie targets for each person, preview the plan, and download a print-ready PDF.</p>
     </header>
 
     <main class="layout">
       <section class="panel form-panel">
         <form action="{{ url_for('plan_preview') }}" method="post" data-meal-filter-form>
-          <div class="field-group">
-            <label for="daily_calories">Daily calorie target</label>
-            <input id="daily_calories" name="daily_calories" type="number" min="1200" max="4500" step="50" value="{{ form_state.daily_calories }}" required>
-          </div>
+          <section class="people-block">
+            <div class="section-heading-row">
+              <h2>People</h2>
+              <button type="button" class="secondary-btn compact-btn" data-add-person>Add person</button>
+            </div>
+            <div class="people-list" data-people-list>
+              {% for person in form_state.people %}
+                <div class="person-row" data-person-row>
+                  <div class="field-group">
+                    <label for="person_name_{{ loop.index0 }}">Name</label>
+                    <input id="person_name_{{ loop.index0 }}" name="person_names" type="text" value="{{ person.name }}" placeholder="Person {{ loop.index }}">
+                  </div>
+                  <div class="field-group">
+                    <label for="person_calories_{{ loop.index0 }}">Daily calories</label>
+                    <input id="person_calories_{{ loop.index0 }}" name="person_calories" type="number" min="1200" max="4500" step="50" value="{{ person.daily_calories }}" required>
+                  </div>
+                  <button type="button" class="secondary-btn compact-btn person-remove-btn" data-remove-person {% if form_state.people|length == 1 %}hidden{% endif %}>Remove</button>
+                </div>
+              {% endfor %}
+            </div>
+          </section>
 
           <section class="filter-block">
             <h2>Dietary filters</h2>
@@ -122,7 +139,7 @@
                 <span class="accordion-meta">Auto-generated</span>
               </summary>
               <div class="picker-body snack-body">
-                <p>The snack portion is calculated automatically from your daily calorie target.</p>
+                <p>The snack portion is calculated automatically from each person's daily calorie target.</p>
                 <p>It appears in the portion guide and printable plan, so you do not need to pick it manually.</p>
               </div>
             </details>
@@ -140,7 +157,10 @@
 
         {% if plan %}
           <form action="{{ url_for('download_plan') }}" method="post" class="download-form">
-            <input type="hidden" name="daily_calories" value="{{ form_state.daily_calories }}">
+            {% for person in form_state.people %}
+              <input type="hidden" name="person_names" value="{{ person.name }}">
+              <input type="hidden" name="person_calories" value="{{ person.daily_calories }}">
+            {% endfor %}
             {% for restriction in form_state.restrictions %}
               <input type="hidden" name="restrictions" value="{{ restriction }}">
             {% endfor %}
@@ -182,13 +202,13 @@
                   <p class="page-label">Page 1</p>
                   <h2>Portion Guide</h2>
                 </div>
-                <p class="page-subtitle">Daily calories: {{ plan.daily_calories }} kcal</p>
+                <p class="page-subtitle">Household calories: {{ plan.household_daily_calories }} kcal</p>
               </header>
 
               <div class="summary-strip">
                 <article>
-                  <span>Daily target</span>
-                  <strong>{{ plan.daily_calories }} kcal</strong>
+                  <span>People</span>
+                  <strong>{{ plan.people|length }}</strong>
                 </article>
                 <article>
                   <span>Breakfast</span>
@@ -208,6 +228,23 @@
                 </article>
               </div>
 
+              <div class="people-summary-grid">
+                {% for person in plan.people %}
+                  <article class="person-summary-card">
+                    <header>
+                      <strong>{{ person.name }}</strong>
+                      <span>{{ person.daily_calories }} kcal/day</span>
+                    </header>
+                    <ul>
+                      <li>Breakfast: {{ person.daily_targets.breakfast }} kcal</li>
+                      <li>Lunch: {{ person.daily_targets.lunch }} kcal</li>
+                      <li>Dinner: {{ person.daily_targets.dinner }} kcal</li>
+                      <li>Snack: {{ person.daily_targets.snack }} kcal</li>
+                    </ul>
+                  </article>
+                {% endfor %}
+              </div>
+
               <section class="portion-section">
                 {% for label, meals in [("Breakfasts", plan.portion_summary.breakfasts), ("Lunches", plan.portion_summary.lunches), ("Dinners", plan.portion_summary.dinners), ("Snack", plan.portion_summary.snack)] %}
                   <div class="portion-group">
@@ -216,7 +253,7 @@
                       <article class="portion-card">
                         <header>
                           <strong>{{ meal.name }}</strong>
-                          <span>{{ meal.calories }} kcal</span>
+                          <span>{{ meal.household.calories }} kcal household</span>
                         </header>
                         {% if meal.suitable_for %}
                           <div class="tag-row block">
@@ -226,10 +263,25 @@
                           </div>
                         {% endif %}
                         <ul>
-                          {% for component in meal.components %}
+                          {% for component in meal.household.components %}
                             <li>{{ component.display }} {{ component.name.lower() }}</li>
                           {% endfor %}
                         </ul>
+                        <div class="person-portions">
+                          {% for person in meal.people %}
+                            <article class="person-portion-card">
+                              <header>
+                                <strong>{{ person.person_name }}</strong>
+                                <span>{{ person.daily_calories }} kcal/day</span>
+                              </header>
+                              <ul>
+                                {% for component in person.portion.components %}
+                                  <li>{{ component.display }} {{ component.name.lower() }}</li>
+                                {% endfor %}
+                              </ul>
+                            </article>
+                          {% endfor %}
+                        </div>
                       </article>
                     {% endfor %}
                   </div>

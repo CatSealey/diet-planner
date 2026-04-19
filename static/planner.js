@@ -52,9 +52,66 @@ function showPlanPage(targetPage) {
   });
 }
 
+function updateRemovePersonButtons(list) {
+  const rows = list.querySelectorAll("[data-person-row]");
+  rows.forEach((row) => {
+    const button = row.querySelector("[data-remove-person]");
+    if (button) {
+      button.hidden = rows.length === 1;
+    }
+  });
+}
+
+function buildPersonRow(index) {
+  const row = document.createElement("div");
+  row.className = "person-row";
+  row.dataset.personRow = "true";
+  row.innerHTML = `
+    <div class="field-group">
+      <label for="person_name_${index}">Name</label>
+      <input id="person_name_${index}" name="person_names" type="text" placeholder="Person ${index + 1}">
+    </div>
+    <div class="field-group">
+      <label for="person_calories_${index}">Daily calories</label>
+      <input id="person_calories_${index}" name="person_calories" type="number" min="1200" max="4500" step="50" value="2200" required>
+    </div>
+    <button type="button" class="secondary-btn compact-btn person-remove-btn" data-remove-person>Remove</button>
+  `;
+  return row;
+}
+
+function setupPeopleEditor(form) {
+  const list = form.querySelector("[data-people-list]");
+  const addButton = form.querySelector("[data-add-person]");
+  if (!list || !addButton) {
+    return;
+  }
+
+  addButton.addEventListener("click", () => {
+    const row = buildPersonRow(list.querySelectorAll("[data-person-row]").length);
+    list.appendChild(row);
+    updateRemovePersonButtons(list);
+  });
+
+  list.addEventListener("click", (event) => {
+    const target = event.target;
+    if (!(target instanceof HTMLElement) || !target.matches("[data-remove-person]")) {
+      return;
+    }
+    const row = target.closest("[data-person-row]");
+    if (row) {
+      row.remove();
+      updateRemovePersonButtons(list);
+    }
+  });
+
+  updateRemovePersonButtons(list);
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   const form = document.querySelector("[data-meal-filter-form]");
   if (form) {
+    setupPeopleEditor(form);
     form.addEventListener("change", (event) => {
       if (event.target instanceof HTMLInputElement && event.target.name === "restrictions") {
         updateMealFilters(form);

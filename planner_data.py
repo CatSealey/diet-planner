@@ -1,3 +1,5 @@
+"""Meal library loading, normalization, and persistence helpers."""
+
 from __future__ import annotations
 
 import json
@@ -23,6 +25,7 @@ BUNDLED_DATA_FILE = Path(__file__).resolve().with_name("starter_meals.json")
 
 
 def normalize_tags(values: list[str] | None) -> list[str]:
+    """Normalize dietary tags to a unique lowercase list."""
     if not values:
         return []
     seen: list[str] = []
@@ -34,6 +37,7 @@ def normalize_tags(values: list[str] | None) -> list[str]:
 
 
 def normalize_meal(meal: dict) -> dict:
+    """Normalize meal data loaded from disk or form input."""
     profiles = {}
     for profile_key, profile in meal["profiles"].items():
         calorie_key = int(profile_key)
@@ -58,6 +62,7 @@ def normalize_meal(meal: dict) -> dict:
 
 
 def serialize_meal(meal: dict) -> dict:
+    """Convert a normalized meal into the JSON storage shape."""
     normalized = normalize_meal(meal)
     return {
         "name": normalized["name"],
@@ -74,11 +79,16 @@ def serialize_meal(meal: dict) -> dict:
 
 
 def load_bundled_meal_library() -> list[dict]:
+    """Load and normalize the bundled starter meal library."""
     meals = json.loads(BUNDLED_DATA_FILE.read_text(encoding="utf-8"))
     return [normalize_meal(meal) for meal in meals]
 
 
-def merge_bundled_meals(stored_meals: list[dict], bundled_meals: list[dict]) -> tuple[list[dict], bool]:
+def merge_bundled_meals(
+    stored_meals: list[dict],
+    bundled_meals: list[dict],
+) -> tuple[list[dict], bool]:
+    """Merge bundled starter meals into stored data without overwriting edits."""
     changed = False
     bundled_lookup = {meal["name"]: meal for meal in bundled_meals}
     merged: list[dict] = []
@@ -101,17 +111,20 @@ def merge_bundled_meals(stored_meals: list[dict], bundled_meals: list[dict]) -> 
 
 
 def save_meal_library(meals: list[dict]) -> None:
+    """Persist the meal library to the editable JSON store."""
     serialized = [serialize_meal(meal) for meal in meals]
     DATA_FILE.write_text(json.dumps(serialized, indent=2), encoding="utf-8")
 
 
 def ensure_data_file() -> None:
+    """Create the editable meal data file on first run."""
     if DATA_FILE.exists():
         return
     save_meal_library(load_bundled_meal_library())
 
 
 def load_meal_library() -> list[dict]:
+    """Load the editable meal library, merging in new bundled meals."""
     ensure_data_file()
     stored_meals = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     normalized_stored = [normalize_meal(meal) for meal in stored_meals]
@@ -122,10 +135,12 @@ def load_meal_library() -> list[dict]:
 
 
 def get_meals_by_name() -> dict[str, dict]:
+    """Return the meal library keyed by meal name."""
     return {meal["name"]: meal for meal in load_meal_library()}
 
 
 def meal_matches_restrictions(meal: dict, restrictions: list[str] | None = None) -> bool:
+    """Return whether a meal satisfies every requested dietary restriction."""
     required = set(normalize_tags(restrictions))
     if not required:
         return True
@@ -133,6 +148,7 @@ def meal_matches_restrictions(meal: dict, restrictions: list[str] | None = None)
 
 
 def get_meals_by_category(restrictions: list[str] | None = None) -> dict[str, list[dict]]:
+    """Return meals grouped by category, optionally filtered by restrictions."""
     categories = {"breakfast": [], "lunch": [], "dinner": []}
     for meal in load_meal_library():
         if meal_matches_restrictions(meal, restrictions):
@@ -141,6 +157,7 @@ def get_meals_by_category(restrictions: list[str] | None = None) -> dict[str, li
 
 
 def upsert_meal(meal: dict, original_name: str | None = None) -> None:
+    """Insert or update a meal in the editable library."""
     normalized = normalize_meal(meal)
     meals = load_meal_library()
     for index, existing in enumerate(meals):
@@ -153,5 +170,6 @@ def upsert_meal(meal: dict, original_name: str | None = None) -> None:
 
 
 def delete_meal(name: str) -> None:
+    """Delete a meal from the editable library by name."""
     meals = [meal for meal in load_meal_library() if meal["name"] != name]
     save_meal_library(meals)

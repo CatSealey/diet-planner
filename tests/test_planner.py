@@ -1,3 +1,5 @@
+"""Regression tests for the planner preview and PDF output."""
+
 from __future__ import annotations
 
 import re
@@ -5,10 +7,17 @@ import unittest
 
 from app import app
 from planner_data import get_meals_by_category
-from planner_service import PlanRequest, build_four_week_plan, build_plan_pdf
+from planner_service import (
+    PersonPlanRequest,
+    PlanRequest,
+    build_four_week_plan,
+    build_plan_pdf,
+)
 
 
 class PlannerFlowTests(unittest.TestCase):
+    """Exercise the main planner flows exposed by the Flask app."""
+
     @classmethod
     def setUpClass(cls):
         cls.client = app.test_client()
@@ -16,6 +25,7 @@ class PlannerFlowTests(unittest.TestCase):
         cls.all_meals = get_meals_by_category()
 
     def test_preview_includes_filter_hooks_and_page_cards(self):
+        """Preview renders the planner UI hooks and tabbed pages."""
         breakfast = self.filtered_meals["breakfast"][0]["name"]
         lunch = self.filtered_meals["lunch"][0]["name"]
         dinner = self.filtered_meals["dinner"][0]["name"]
@@ -23,7 +33,8 @@ class PlannerFlowTests(unittest.TestCase):
         response = self.client.post(
             "/plan",
             data={
-                "daily_calories": "2000",
+                "person_names": ["Alex", "Sam"],
+                "person_calories": ["2000", "1800"],
                 "restrictions": ["gluten-free", "dairy-free"],
                 "breakfasts": [breakfast],
                 "lunches": [lunch],
@@ -43,8 +54,12 @@ class PlannerFlowTests(unittest.TestCase):
         self.assertEqual(page.count('data-page-target='), 5)
         self.assertIn('data-plan-page="portion-guide"', page)
         self.assertEqual(page.count('data-plan-page="week-'), 4)
+        self.assertIn("Household calories: 3800 kcal", page)
+        self.assertIn("Alex", page)
+        self.assertIn("Sam", page)
 
     def test_preview_rejects_meals_outside_active_restrictions(self):
+        """Restricted previews reject meals that no longer satisfy the filter."""
         filtered_breakfast_names = {meal["name"] for meal in self.filtered_meals["breakfast"]}
         invalid_breakfast = next(
             meal["name"]
@@ -57,7 +72,8 @@ class PlannerFlowTests(unittest.TestCase):
         response = self.client.post(
             "/plan",
             data={
-                "daily_calories": "2000",
+                "person_names": ["Alex"],
+                "person_calories": ["2000"],
                 "restrictions": ["gluten-free", "dairy-free"],
                 "breakfasts": [invalid_breakfast],
                 "lunches": [lunch],
@@ -69,12 +85,16 @@ class PlannerFlowTests(unittest.TestCase):
         self.assertIn("selected breakfasts no longer exists", response.get_data(as_text=True))
 
     def test_pdf_has_one_portion_page_and_four_week_pages(self):
+        """Generated PDFs keep the expected five-page structure."""
         breakfast = self.filtered_meals["breakfast"][0]["name"]
         lunch = self.filtered_meals["lunch"][0]["name"]
         dinner = self.filtered_meals["dinner"][0]["name"]
         plan = build_four_week_plan(
             PlanRequest(
-                daily_calories=2000,
+                people=[
+                    PersonPlanRequest(name="Alex", daily_calories=2000),
+                    PersonPlanRequest(name="Sam", daily_calories=1800),
+                ],
                 breakfasts=[breakfast],
                 lunches=[lunch],
                 dinners=[dinner],
